@@ -1,0 +1,9 @@
+{
+  "name": "Agentz Python gate",
+  "description": "Pull-request gate for a Python repository: install, test and publish one gate status.",
+  "iconName": "check",
+  "categories": [
+    "Continuous integration",
+    "Python"
+  ]
+}

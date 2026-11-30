@@ -1,0 +1,9 @@
+{
+  "name": "Agentz Node gate",
+  "description": "Pull-request gate for a Node repository: install, test and publish one gate status.",
+  "iconName": "check",
+  "categories": [
+    "Continuous integration",
+    "JavaScript"
+  ]
+}
