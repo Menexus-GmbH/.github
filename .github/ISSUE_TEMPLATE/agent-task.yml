@@ -1,0 +1,66 @@
+name: Agent task
+description: A bounded task for an Agentz agent session
+title: "[agent] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form defines a bounded task. It grants no authority to sign, authorise, deploy or publish.
+        Read `AGENTS.md` and `.github/AGENT_GITHUB_CONTRACT.md` before starting.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Rosetta role
+      description: The dispatch role for this task. L5-L7 are counsel only, not deployable executors.
+      options:
+        - L1 boundary / intake
+        - L2 explore / candidates
+        - L3 audit / evidence
+        - L4 execute / stage
+        - L5 architecture counsel
+        - L6 archive / negative boundary
+        - L7 constitutional witness
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+      description: One concrete outcome, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and write set
+      description: Exact paths or repositories this task may change. Anything else is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: stop
+    attributes:
+      label: Stop condition
+      description: The observable condition that closes the task, including what counts as failure.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence required
+      description: Commands, checks, receipts or sources that must be attached to the pull request.
+    validations:
+      required: true
+  - type: textarea
+    id: owner
+    attributes:
+      label: Owner decision, if any
+      description: Leave blank when the task is mechanical and within an existing mandate.
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Boundary
+      options:
+        - label: This task does not sign, authorise, deploy, publish, pay or contact anyone.
+          required: true
+        - label: No secret, key, personal record or customer data will be added to the repository.
+          required: true
